@@ -3,6 +3,7 @@
   <img src="https://cdn.contabo.com/logo_small_linux.svg" alt="Linux" title="Linux" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_git.svg" alt="Git" title="Git" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_jenkins.svg" alt="Jenkins" title="Jenkins" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.contabo.com/logo_small_ansible.svg" alt="Jenkins" title="Jenkins" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_gitlab-1.svg" alt="GitLab" title="GitLab" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_circleci.svg" alt="CircleCI" title="CircleCI" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_travisci.svg" alt="Travis CI" title="Travis CI" height="40"/>&nbsp;&nbsp;
