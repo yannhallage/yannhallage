@@ -15,8 +15,9 @@
   <img src="https://cdn.contabo.com/logo_small_grafana.svg" alt="Grafana" title="Grafana" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_prometheus.svg" alt="Prometheus" title="Prometheus" height="40"/>
   <br><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="40"/>
-
+  <br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" height="40"/>&nbsp;&nbsp;
+  
 </div>
