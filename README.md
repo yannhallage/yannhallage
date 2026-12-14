@@ -7,8 +7,8 @@
   <img src="https://cdn.contabo.com/logo_small_circleci.svg" alt="CircleCI" title="CircleCI" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_travisci.svg" alt="Travis CI" title="Travis CI" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_selenium.svg" alt="Selenium" title="Selenium" height="40"/>
+  <img src="https://cdn.contabo.com/logo_small_cypress.svg" alt="Cypress" title="Cypress" height="40"/>;
   <br><br>
-  <img src="https://cdn.contabo.com/logo_small_cypress.svg" alt="Cypress" title="Cypress" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/Docker.svg" alt="Docker" title="Docker" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_kubernetes.svg" alt="Kubernetes" title="Kubernetes" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.contabo.com/logo_small_ansible.svg" alt="Jenkins" title="Jenkins" height="40"/>&nbsp;&nbsp;
